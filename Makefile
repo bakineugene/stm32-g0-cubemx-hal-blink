@@ -118,7 +118,7 @@ C_INCLUDES =  \
 -ICore/Inc \
 -IDrivers/STM32G0xx_HAL_Driver/Inc \
 -IDrivers/STM32G0xx_HAL_Driver/Inc/Legacy \
--IDrivers/CMSIS/Device/ST/STM32G0xx/Include \
+-Icmsis/Include \
 -IDrivers/CMSIS/Include
 
 
