@@ -119,7 +119,7 @@ C_INCLUDES =  \
 -IDrivers/STM32G0xx_HAL_Driver/Inc \
 -IDrivers/STM32G0xx_HAL_Driver/Inc/Legacy \
 -Icmsis/Include \
--IDrivers/CMSIS/Include
+-Icmsis_core/Include
 
 
 # compile gcc flags
