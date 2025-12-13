@@ -57,8 +57,8 @@ Core/Src/sysmem.c \
 Core/Src/syscalls.c
 
 # ASM sources
-ASM_SOURCES =  \
-startup_stm32g030xx.s
+ASM_SOURCES = \
+cmsis/Source/Templates/gcc/startup_stm32g030xx.s
 
 # ASMM sources
 ASMM_SOURCES = 
