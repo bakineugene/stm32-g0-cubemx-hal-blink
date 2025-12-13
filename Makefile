@@ -184,6 +184,9 @@ $(BUILD_DIR)/%.bin: $(BUILD_DIR)/%.elf | $(BUILD_DIR)
 $(BUILD_DIR):
 	mkdir $@		
 
+flash: all
+	openocd -f interface/stlink-v2.cfg -f target/stm32g0x.cfg -c "program ${BUILD_DIR}/${TARGET}.bin verify reset exit 0x08000000"
+
 #######################################
 # clean up
 #######################################
