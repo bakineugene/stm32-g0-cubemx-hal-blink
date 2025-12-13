@@ -52,7 +52,7 @@ Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_pwr_ex.c \
 Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_cortex.c \
 Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal.c \
 Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_exti.c \
-Core/Src/system_stm32g0xx.c \
+cmsis/Source/Templates/system_stm32g0xx.c \
 Core/Src/sysmem.c \
 Core/Src/syscalls.c
 
