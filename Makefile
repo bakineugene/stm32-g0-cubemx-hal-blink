@@ -39,19 +39,19 @@ C_SOURCES =  \
 Core/Src/main.c \
 Core/Src/stm32g0xx_it.c \
 Core/Src/stm32g0xx_hal_msp.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_rcc.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_rcc_ex.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_ll_rcc.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_flash.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_flash_ex.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_gpio.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_dma.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_dma_ex.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_pwr.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_pwr_ex.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_cortex.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal.c \
-Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_exti.c \
+hal_driver/Src/stm32g0xx_hal_rcc.c \
+hal_driver/Src/stm32g0xx_hal_rcc_ex.c \
+hal_driver/Src/stm32g0xx_ll_rcc.c \
+hal_driver/Src/stm32g0xx_hal_flash.c \
+hal_driver/Src/stm32g0xx_hal_flash_ex.c \
+hal_driver/Src/stm32g0xx_hal_gpio.c \
+hal_driver/Src/stm32g0xx_hal_dma.c \
+hal_driver/Src/stm32g0xx_hal_dma_ex.c \
+hal_driver/Src/stm32g0xx_hal_pwr.c \
+hal_driver/Src/stm32g0xx_hal_pwr_ex.c \
+hal_driver/Src/stm32g0xx_hal_cortex.c \
+hal_driver/Src/stm32g0xx_hal.c \
+hal_driver/Src/stm32g0xx_hal_exti.c \
 cmsis/Source/Templates/system_stm32g0xx.c \
 Core/Src/sysmem.c \
 Core/Src/syscalls.c
@@ -116,8 +116,8 @@ AS_INCLUDES =
 # C includes
 C_INCLUDES =  \
 -ICore/Inc \
--IDrivers/STM32G0xx_HAL_Driver/Inc \
--IDrivers/STM32G0xx_HAL_Driver/Inc/Legacy \
+-Ihal_driver/Inc \
+-Ihal_driver/Inc/Legacy \
 -Icmsis/Include \
 -Icmsis_core/Include
 

@@ -4,3 +4,6 @@
 [submodule "cmsis_core"]
 	path = cmsis_core
 	url = git@github.com:STMicroelectronics/cmsis-core.git
+[submodule "hal_driver"]
+	path = hal_driver
+	url = git@github.com:STMicroelectronics/stm32g0xx-hal-driver.git
